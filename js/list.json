@@ -1,65 +1,65 @@
 [
 	{
-		"image":"images/s1.jpg",
-		"title":"海景",
+		"image":"images/CJ.jpg",
+		"title":"魟魚",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2023",
-		"type":"sea"
+		"type": "biology"
 	},
 
 	{
-		"image":"images/s2.jpg",
-		"title":"海景",
+		"image":"images/FI.jpg",
+		"title":"四眼魚",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2023",
-		"type":"sea"
+		"type": "biology"
 	},
 
 	{
-		"image":"images/s3.jpg",
-		"title":"海景",
+		"image":"images/ST.jpg",
+		"title":"海星",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2026",
-		"type":"sea"
+		"type": "biology"
 	},
 
     {
-		"image":"images/b1.jpg",
-		"title":"瓢蟲",
+		"image":"images/PL1.jpg",
+		"title":"葉子",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2024",
-		"type":"insect"
+		"type":"plant"
 	},
 
     {
-		"image":"images/b2.jpg",
-		"title":"蝸牛",
+		"image":"images/PL2.jpg",
+		"title":"樹根",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2024",
-		"type":"insect"
+		"type":"plant"
 	},
 
     {
-		"image":"images/f1.jpg",
-		"title":"花朵",
+		"image":"images/SE.jpg",
+		"title":"藍色的",
 		"material":"照片",
 		"s":"20 x 30 cm",
 		"year":"2025",
-		"type":"flower"
+		"type":"water"
 	},
     
     {
-		"image":"images/f2.jpg",
-		"title":"橡果實",
+		"image":"images/DSE.jpg",
+		"title":"深色的",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2026",
-		"type":"flower"
+		"type":"water"
 	}
 ]
 
