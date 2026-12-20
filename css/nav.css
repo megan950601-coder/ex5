@@ -1,0 +1,53 @@
+/* 兩頁共用 Logo：置中，上下各留 10px；手機版調整圖片寬度。 */
+.site-brand {
+    display: grid;
+    justify-items: center;
+    padding: 10px 0;
+}
+
+.site-brand img {
+    display: block;
+    width: 8vw;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .site-brand img {
+        width: 30vw;
+    }
+}
+
+/* 首頁和裡世界共用導覽列：在這裡一起調整配色、間距和字級。 */
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 clamp(2px, 3vw, 36px);
+    padding: 4px 8px;
+    background: #223763;
+    font: 700 clamp(0.85rem, 2vw, 1.05rem)/1.4 system-ui, sans-serif;
+}
+
+.site-nav a {
+    flex: 0 0 auto;
+    padding: 12px clamp(7px, 2vw, 20px);
+    border: 0;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+    background: #36558f;
+    color: #fff;
+}
+
+#about,
+#introduction {
+    scroll-margin-top: 100px;
+}

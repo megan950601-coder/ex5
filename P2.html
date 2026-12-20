@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>深夜_$#*&辦#&室</title>
+    <link rel="stylesheet" href="css/final.css">
+    <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+    <script src="js/nav.js"></script>
+    <link rel="stylesheet" href="css/P2.css">
+    <script src="js/P2.js" defer></script>
+</head>
+<body id="gototop">
+    <header>
+        <!--logo-->
+        <div class="logo">
+            <a href="#">
+            <img src="images/LOGO.png">
+            </a>
+        </div>
+        <!--menu-->
+        <div class="menu">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z" stroke="currentColor"/></svg>
+        </div>
+    </header>  
+
+    <!--nav-->
+    <nav></nav>
+
+    <main>
+        <video muted playsinline preload="auto" aria-label="午夜辦公室監視影片，往下捲動前進，往上捲動倒退">
+            <source src="images/D-scroll.mp4" type="video/mp4">
+        </video>
+    </main>
+
+    <section class="report" aria-labelledby="report-title">
+        <form id="report">
+            <div class="report-code">ABNORMALITY REPORT <span>夜晚調查</span></div>
+            <h1 id="report-title">異常事件回報單</h1>
+            <dl>
+                <div><dt>協助人員</dt><dd>NO. 0670</dd></div>
+                <div><dt>巡查時間</dt><dd>03:00AM</dd></div>
+                <div><dt>巡查地點</dt><dd>玩具辦公室</dd></div>
+            </dl>
+            <fieldset>
+                <legend>和首頁影片相比，你發現哪一處異常？</legend>
+                <label><input type="radio" name="finding" value="A" required>A辦公室入口的燈光</label>
+                <label><input type="radio" name="finding" value="B">B櫃台上的玩具</label>
+                <label><input type="radio" name="finding" value="C">C走廊左側的門窗</label>
+                <label><input type="radio" name="finding" value="D">D走廊入口的牆面圖案</label>
+                <label><input type="radio" name="finding" value="E">E正前方走廊盡頭的右牆圖案</label>
+            </fieldset>
+            <label class="confirm"><input type="checkbox" name="confirmed" required>我已確認以上回報內容屬實</label>
+            <button type="submit">提交</button>
+            <div class="record" hidden>
+                <strong>監視紀錄E 區 00:11~00:18</strong>
+                <p>走廊盡頭的右牆上，雲朵吞噬了太陽。</p>
+                <p>兩位吉祥物原本並肩微笑。現在，只有雲朵還在笑</p>
+            </div>
+            <p role="status"></p>
+        </form>
+    </section>
+</body>
+
+</html>

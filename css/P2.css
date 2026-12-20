@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@200..900&display=swap');
+
+main,
+main video {
+    box-sizing: border-box;
+}
+
+html,
+body,
+main {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    scroll-behavior: smooth;
+    
+
+}
+
+body {
+    background: #080a0e;
+    font-family: "Chiron GoRound TC", sans-serif;
+}
+
+main {
+    position: relative;
+    min-height: 600vh;
+    min-height: 600svh;
+}
+
+main::after {
+    content: "";
+    position: absolute;
+    top: 22px;
+    left: 50%;
+    width: 22px;
+    height: 22px;
+    border-right: 3px solid white;
+    border-bottom: 3px solid white;
+    transform: translateX(-50%) rotate(45deg);
+    filter: drop-shadow(0 2px 4px #000);
+    pointer-events: none;
+    z-index: 1;
+}
+
+main.scrolled::after {
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    main::after { transition: opacity .18s ease; }
+}
+
+video {
+    position: sticky;
+    top: var(--nav-height, 0px);
+    display: block;
+    width: 100%;
+    height: calc(100vh - var(--nav-height, 0px));
+    height: calc(100dvh - var(--nav-height, 0px));
+    background: #080a0e;
+    object-fit: cover;
+}
+
+.report, .report * {
+    box-sizing: border-box;
+}
+
+.report {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: 100%;
+    margin: 0;
+    padding: clamp(48px, 9vw, 120px) 16px;
+    background: radial-gradient(ellipse at center, #203250, #080a0e 78%);
+    color: #192f4d;
+}
+
+.report::before {
+    content: "";
+    position: absolute;
+    inset: -64px;
+    pointer-events: none;
+    background-image: repeating-linear-gradient(transparent 0 2px, #02081755 2px 4px),
+                      var(--tv-noise, none);
+    opacity: .1;
+    z-index: -1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .report.in-view::before {
+        animation: grain .5s steps(1) infinite;
+    }
+    @keyframes grain {
+        20% { transform: translate(39px, -17px); }
+        40% { transform: translate(-23px, 51px); }
+        60% { transform: translate(9px, 29px); }
+        80% { transform: translate(-47px, -36px); }
+    }
+}
+
+.report form {
+    position: relative;
+    width: min(100%, 640px);
+    margin: auto;
+    padding: clamp(20px, 5vw, 52px);
+    background: #f5f1e5;
+    box-shadow: 0 24px 64px #0008, 4px 5px #c8c4b9;
+    border-top: 8px solid #42638b;
+}
+
+.report-code {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+    font: bold 13px/1.5 monospace;
+    letter-spacing: .1em;
+}
+
+.report h1 {
+    margin: 20px 0;
+    font: 900 clamp(24px, 5vw, 36px)/1.4;
+    letter-spacing: .12em;
+}
+
+.report dl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    margin: 0 0 24px;
+    padding: 12px 0;
+    border-block: 2px solid;
+}
+
+.report dt { 
+    font-size: .82rem; color: #50617a; 
+}
+.report dd { 
+    margin: 0; font-weight: bold; 
+}
+.report fieldset { 
+    padding: 0; border: 0; margin: 0; min-width: 0; 
+}
+.report legend { 
+    font-weight: bold; padding: 0 0 12px; 
+}
+.report label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 8px;
+    cursor: pointer;
+}
+.report fieldset label:last-of-type {
+    border-bottom: 1px solid #192f4d38;
+}
+.report fieldset label:hover,
+.report fieldset label:has(:checked) {
+    background: #dce5ea; 
+}
+.report input {
+    flex: none;
+    width: 19px;
+    height: 19px;
+    accent-color: #254d77;
+    margin: 0;
+}
+.report .confirm {
+    margin-top: 14px; font-weight: bold; 
+}
+.report button {
+    display: block;
+    width: 60%;
+    margin: 24px auto 0;
+    padding: 12px;
+    background: #192f4d;
+    color: white;
+    font: inherit;
+    letter-spacing: .2em;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.report button:hover { 
+    background: #345985;
+}
+.report [role="status"] {
+     color: #992522; margin: 0; font-weight: bold; 
+}
+.report [role="status"]:not(:empty) { 
+    margin-top: 16px; 
+}
+.report button[hidden] { display: none; }
+.report .record {
+    border-top: 2px solid;
+    padding-top: 16px;
+    margin-top: 12px;
+}
+.report .record p { margin: 6px 0; }
+.report.approved label { cursor: default; }
+.report.approved [role="status"] {
+    width: fit-content;
+    margin-left: auto;
+    border: 5px double;
+    padding: 4px 14px;
+    font-size: 1.6rem;
+    letter-spacing: .15em;
+    transform: rotate(-9deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+    .report.approved [role="status"] { animation: stamp .28s ease-out; }
+    @keyframes stamp {
+        from { opacity: 0; transform: rotate(-15deg) scale(1.5); }
+    }
+}

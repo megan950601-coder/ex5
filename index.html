@@ -3,15 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content=" width=device-width, initial-scale=1.0 ">
-<title>AJAX</title>
+<title>深夜玩具辦公室</title>
 
 <!--swiper-->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
 <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 
-<link href="css/ex5.css" rel="stylesheet" type="text/css">
+<!--aos-->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<link href="css/final.css" rel="stylesheet" type="text/css">
 <script type="text/javascript" src="https://code.jquery.com/jquery-latest.min.js"></script>
-<script type="text/javascript" src="js/ex5.js"></script>
+<script type="text/javascript" src="js/final.js"></script>
 
 <!--original-->
 
@@ -41,30 +45,38 @@
             <video class="slideVideo" autoplay muted loop playsinline preload="metadata">
                     <source src="images/F.mp4" type="video/mp4">
             </video>
-            <h1>garden eel</h1>
-        </div>
-
-        <div class="swiper-slide">
-            <video class="slideVideo" autoplay muted loop playsinline preload="metadata">
-                    <source src="images/D.mp4" type="video/mp4">
-            </video>
-            <h1>Crab</h1>
         </div>
     </div>
-    <div class="swiper-button-next"></div>
-    <div class="swiper-button-prev"></div>
-    <div class="swiper-pagination"></div>
 </div>
 
+<section class="mission" data-aos="flip-left"
+                            data-aos-easing="ease-out-cubic"
+                            data-aos-duration="2000">
+     
+    <span>SPECIAL MISSION</span>
+        <h1>任務</h1>
+            <h2>
+                最近公司發生了一些怪事<br>
+                但誰也說不上來哪裡不對勁<br>
+                能請你幫幫我們嗎？
+            </h2>
+            <!-- 首頁最下方的上班入口 -->
+                <p>仔細看完首頁影片進入辦公室後，觀察周遭環境，找出一處不尋常的地方</p>
+                    <div class="start-work">
+                        <a href="P2.html">開始調查</a>
+                    </div>
+    
+</section>
 <!--menu-->
 <section>
-    <h1>More to Explore</h1>
-    
+    <!-- Book：夜班指南標題兩側的螢火微光 -->
+    <h1 class="firefly-title"><span>夜班</span></h1>
+
     <!--aside--><!--其中一種解法-->
     <aside>
-        <div class="list" data-file="biology">生物</div>
-        <div class="list" data-file="plant">植物</div>
-        <div class="list" data-file="water">水</div>
+        <div class="list" data-file="biology">值班名單</div>
+        <div class="list" data-file="plant">辦公區域</div>
+        <div class="list" data-file="water">吉祥物</div>
 
     </aside>
 
@@ -78,6 +90,29 @@
         <div class="content"></div>
     </article>
 </section>
+
+
+<!-- Book：影片下方的黑板，只展示粉筆插圖 -->
+<!--<figure class="art-board">
+    <img src="images/ART.png" alt="白色粉筆畫的玩具與星星" loading="lazy">
+</figure>-->
+<!-- swiper -->
+ <figure class="art-board" data-aos="zoom-in-up">
+    <h1>未來計畫</h1>
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="images/ART.png" alt="白色粉筆畫的玩具與星星" loading="lazy">
+                </div>
+                <div class="swiper-slide">
+                    <img src="images/cloud_b.png" alt="白色粉筆畫的玩具與星星" loading="lazy">
+                </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+</figure>
+
 
 <!--totop-->
 <div class="totopbt">

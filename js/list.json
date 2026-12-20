@@ -1,34 +1,52 @@
 [
 	{
-		"image":"images/CJ.jpg",
-		"title":"魟魚",
-		"material":"照片",
-		"size":"20 x 30 cm",
-		"year":"2023",
+		"image":"images/PEOPLE3-1.png",
+		"title":"李明杰",
+		"material":"職務｜設計師",
+		"size":"備註｜喜歡在晚上來上班",
+		"year":"上班時間23:00-7:00",
+		"type": "biology"
+	},
+	
+	{
+		"image":"images/PEOPLE1.png",
+		"title":"納諾瓦",
+		"material":"職務｜會計師",
+		"size":"備註｜常奔走於各個部門之間",
+		"year":"上班時間23:00-7:00",
 		"type": "biology"
 	},
 
 	{
-		"image":"images/FI.jpg",
-		"title":"四眼魚",
-		"material":"照片",
-		"size":"20 x 30 cm",
-		"year":"2023",
-		"type": "biology"
-	},
-
-	{
-		"image":"images/ST.jpg",
-		"title":"海星",
-		"material":"照片",
-		"size":"20 x 30 cm",
-		"year":"2026",
+		"image":"images/PEOPLE2-1.png",
+		"title":"潔西卡",
+		"material":"職務｜櫃台值班",
+		"size":"備註｜每次看到她都在吃點心",
+		"year":"上班時間23:00-7:00",
 		"type": "biology"
 	},
 
     {
-		"image":"images/PL1.jpg",
-		"title":"葉子",
+		"image":"images/GLA.png",
+		"title":"設計研究部門",
+		"material":"熬夜大師",
+		"size":"20 x 30 cm",
+		"year":"2024",
+		"type":"plant"
+	},
+
+    {
+		"image":"images/GLA2.png",
+		"title":"會計部門",
+		"material":"會計會計!",
+		"size":"20 x 30 cm",
+		"year":"2024",
+		"type":"plant"
+	},
+
+	{
+		"image":"images/GLA3.png",
+		"title":"其它部門",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2024",
@@ -36,28 +54,19 @@
 	},
 
     {
-		"image":"images/PL2.jpg",
-		"title":"樹根",
-		"material":"照片",
-		"size":"20 x 30 cm",
-		"year":"2024",
-		"type":"plant"
-	},
-
-    {
-		"image":"images/SE.jpg",
-		"title":"藍色的",
-		"material":"照片",
-		"s":"20 x 30 cm",
+		"image":"images/SUN.png",
+		"title":"太陽EOE",
+		"material":"第一代吉祥物",
+		"size":"代名詞:開朗、活潑、正義",
 		"year":"2025",
 		"type":"water"
 	},
     
     {
-		"image":"images/DSE.jpg",
-		"title":"深色的",
-		"material":"照片",
-		"size":"20 x 30 cm",
+		"image":"images/cloud_c.png",
+		"title":"雲DER",
+		"material":"第二代吉祥物",
+		"size":"代名詞:溫柔、善良、夢想",
 		"year":"2026",
 		"type":"water"
 	}
